@@ -4,4 +4,4 @@ I'm a vibecoder on my free time. Pretty sure you don't know me and I don't know 
 # I don't always maintain my repo, 
 cuz I can get really busy with Life or lose interest for a while. Even if I labeled my repo with "maintenance mode", it doesn't guarantee I would and will fix bugs or things when they broke. Don't expect anything from me, and all of my repo is free to fork and use, some under MIT license so yeah that's it
 
-> *I'm not trying to impress anyone or anybody because i know very well that I am suck. If you're against AI slop, then feel free to leave and never come back here ever again cuz i have no right to stop you from leaving*
+> *I'm not trying to impress you nor anyone with my code because i know very well that I am suck. If you're against AI slop, then feel free to leave and never come back here ever again cuz i have no right to stop you from leaving*
