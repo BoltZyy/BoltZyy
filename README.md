@@ -8,3 +8,5 @@ cuz I can get really busy with Life or lose interest for a while (life's suck, i
 
 
 PS: I'm not a native speaker, so apologize for mistakes in my words
+
+> *Build it because you love building it. Share it because others might enjoy it. Maintain it while you can, not because you're obligated to.*
